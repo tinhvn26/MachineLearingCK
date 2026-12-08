@@ -1,0 +1,3 @@
+true_label,predicted_legitimate,predicted_phishing
+Legitimate,26680,6
+Phishing,68,19964

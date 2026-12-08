@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+# Datasets and generated artifacts
+/data/*
+!/data/README.md
+/working/
+/outputs/
+*.joblib
+*.pkl
+*.pickle
+*.zip
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

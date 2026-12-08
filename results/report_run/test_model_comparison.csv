@@ -1,0 +1,5 @@
+model,accuracy,f1_phishing
+Logistic Regression,0.9962,0.9955
+Decision Tree,0.9973,0.9969
+Random Forest,0.9984,0.9982
+Linear SVM,0.9977,0.9973

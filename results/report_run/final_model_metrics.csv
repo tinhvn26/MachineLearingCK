@@ -1,0 +1,2 @@
+model,feature_group,test_rows,accuracy,precision_phishing,recall_phishing,f1_phishing,tn,fp,fn,tp
+Random Forest,Combined,46718,0.99841603,0.99969955,0.99660543,0.99815009,26680,6,68,19964

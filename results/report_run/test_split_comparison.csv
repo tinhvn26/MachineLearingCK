@@ -1,0 +1,3 @@
+protocol,accuracy,f1_phishing
+Grouped (hostname + URL features),0.9984,0.9982
+Random stratified,0.9986,0.9984

@@ -1,0 +1,4 @@
+split,legitimate,phishing,rows
+train,89472,65497,154969
+validation,18692,14991,33683
+test,26686,20032,46718

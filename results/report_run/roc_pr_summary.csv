@@ -1,0 +1,5 @@
+model,roc_auc_rounded,average_precision_rounded
+Logistic Regression,0.9999,0.9999
+Decision Tree,0.9973,0.9951
+Random Forest,1.0000,1.0000
+Linear SVM,1.0000,1.0000

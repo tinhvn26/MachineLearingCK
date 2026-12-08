@@ -1,0 +1,4 @@
+feature_group,model,accuracy,f1_phishing
+URL only,Random Forest,0.8523,0.8043
+Webpage only,Random Forest,0.9975,0.9971
+Combined,Random Forest,0.9984,0.9982
